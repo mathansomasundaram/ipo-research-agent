@@ -17,6 +17,18 @@
       "updated_at": "2026-11-29T20:47:04.217540+00:00",
       "stage": "ANALYSIS_VALIDATION",
       "error": "Analysis validation failed: Section 'Financial Health' cites unknown evidence IDs: ['financials'] | Section 'Is the Profit Real Cash' cites unknown evidence IDs: ['financials'] | Section 'Business Quality' cites unknown evidence IDs: ['financials'] | Section 'Important Red Flags' cites unknown evidence IDs: ['financials'] | Section 'Pros' cites unknown evidence IDs: ['financials'] | Section 'Cons' cites unknown evidence IDs: ['financials'] | Section 'Data Gaps' cites unknown evidence IDs: ['financials'] | Section 'Final Summary' cites unknown evidence IDs: ['financials']"
+    },
+    "monomark-engineering-india-limited_2026-12-02": {
+      "status": "FAILED",
+      "updated_at": "2026-12-01T02:54:47.082542+00:00",
+      "stage": "LLM_ANALYSIS",
+      "error": "OpenRouter response failed strict validation: 15 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...gh\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
+    },
+    "swara-baby-products-limited_2026-12-02": {
+      "status": "FAILED",
+      "updated_at": "2026-12-01T02:54:47.082542+00:00",
+      "stage": "ANALYSIS_VALIDATION",
+      "error": "Analysis validation failed: Section 'Business and earnings engine' cites unknown evidence IDs: ['EVENT-019'] | Section 'IPO deal terms and use of proceeds' cites unknown evidence IDs: ['EVENT-008', 'EVENT-028'] | Section 'Current market sentiment' cites unknown evidence IDs: ['EVENT-001', 'EVENT-028'] | Red flag 'Financial calculations and source data conflict.' cites unknown evidence IDs: ['EVENT-008'] | Red flag 'IPO size and fresh-issue amount are inconsistent across supplied evidence.' cites unknown evidence IDs: ['EVENT-008', 'EVENT-028']"
     }
   }
 }
