@@ -32,9 +32,21 @@
     },
     "gujarat-victory-forgings-limited_2026-12-07": {
       "status": "FAILED",
-      "updated_at": "2026-12-04T21:05:30.997049+00:00",
+      "updated_at": "2026-12-05T20:48:04.306400+00:00",
       "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
+      "error": "OpenRouter response failed strict validation: 10 validation errors for IPOAnalysis company_name   Field required [type=missing, input_value={'company': None}, input_type=dict]     For further information visit https://errors.pydantic.dev/2.14/v/missing verdict   Field required [type=missing, input_value={'company': None}, input_type=dict]     For further information visit https://errors.pydantic.dev/2.14/v/missing confidence   Field required [type=missing, input_value={'company': None}, input_type=dict]     For further information visit https://errors.pydantic.dev/2.14/v/missing verdict_reasons   Field required [type=missing, input_value={'company': None}, input_type=dict]     For further in"
+    },
+    "shreyas-fabtech-limited_2026-12-07": {
+      "status": "FAILED",
+      "updated_at": "2026-12-05T20:48:04.306400+00:00",
+      "stage": "LLM_ANALYSIS",
+      "error": "OpenRouter response failed strict validation: 24 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...gh\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
+    },
+    "yogiraj-powertech-limited_2026-12-07": {
+      "status": "FAILED",
+      "updated_at": "2026-12-05T20:48:04.306400+00:00",
+      "stage": "EVIDENCE_COLLECTION",
+      "error": "Unable to download a usable RHP/DRHP from official/provider candidates. https://nsearchives.nseindia.com/content/ipo/RHP_YOGIRAJ.zip: 404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/ipo/RHP_YOGIRAJ.zip | https://nsearchives.nseindia.com/content/ipo/RHP_YOGIRAJ.pdf: 404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/ipo/RHP_YOGIRAJ.pdf | https://nsearchives.nseindia.com/content/ipo/DRHP_YOGIRAJ.zip: 404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/ipo/DRHP_YOGIRAJ.zip"
     }
   }
 }
