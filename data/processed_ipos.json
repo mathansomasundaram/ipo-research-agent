@@ -81,6 +81,18 @@
       "confidence": "MEDIUM",
       "evidence_hash": "4c30e5d672145ccef9207cc8f2f32518cdcf4b86227096c05c846a16c8b2153f",
       "report_file": "2026-12-09_aditya-creative-ornaments-limited.pdf"
+    },
+    "social-worth-technologies-limited_2026-12-10": {
+      "status": "FAILED",
+      "updated_at": "2026-12-08T23:42:19.124270+00:00",
+      "stage": "LLM_ANALYSIS",
+      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
+    },
+    "lalbaba-engineering-limited_2026-12-10": {
+      "status": "FAILED",
+      "updated_at": "2026-12-08T23:42:19.124270+00:00",
+      "stage": "LLM_ANALYSIS",
+      "error": "OpenRouter response failed strict validation: 24 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...gh\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
     }
   }
 }
