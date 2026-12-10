@@ -1,11 +1,5 @@
 {
   "processed": {
-    "foodlink-f-b-holdings-india-limited_2026-11-26": {
-      "status": "FAILED",
-      "updated_at": "2026-11-24T22:40:44.854287+00:00",
-      "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter response failed strict validation: 21 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...sk\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
-    },
     "matangi-rubber-limited_2026-12-01": {
       "status": "FAILED",
       "updated_at": "2026-11-29T20:47:04.217540+00:00",
@@ -93,6 +87,18 @@
       "updated_at": "2026-12-08T23:42:19.124270+00:00",
       "stage": "LLM_ANALYSIS",
       "error": "OpenRouter response failed strict validation: 24 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...gh\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
+    },
+    "atomberg-technologies-limited_2026-12-11": {
+      "status": "FAILED",
+      "updated_at": "2026-12-10T03:28:01.454548+00:00",
+      "stage": "LLM_ANALYSIS",
+      "error": "OpenRouter response failed strict validation: 21 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...gh\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
+    },
+    "oravel-stays-limited_2026-12-11": {
+      "status": "FAILED",
+      "updated_at": "2026-12-10T03:28:01.454548+00:00",
+      "stage": "LLM_ANALYSIS",
+      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
     }
   }
 }
