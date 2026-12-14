@@ -99,6 +99,18 @@
       "updated_at": "2026-12-10T03:28:01.454548+00:00",
       "stage": "LLM_ANALYSIS",
       "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
+    },
+    "alps-digital-devices-limited_2026-12-15": {
+      "status": "FAILED",
+      "updated_at": "2026-12-14T03:55:33.692385+00:00",
+      "stage": "LLM_ANALYSIS",
+      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
+    },
+    "dasra-healthcare-limited_2026-12-15": {
+      "status": "FAILED",
+      "updated_at": "2026-12-14T03:55:33.692385+00:00",
+      "stage": "LLM_ANALYSIS",
+      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
     }
   }
 }
