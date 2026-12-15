@@ -1,11 +1,5 @@
 {
   "processed": {
-    "matangi-rubber-limited_2026-12-01": {
-      "status": "FAILED",
-      "updated_at": "2026-11-29T20:47:04.217540+00:00",
-      "stage": "ANALYSIS_VALIDATION",
-      "error": "Analysis validation failed: Section 'Financial Health' cites unknown evidence IDs: ['financials'] | Section 'Is the Profit Real Cash' cites unknown evidence IDs: ['financials'] | Section 'Business Quality' cites unknown evidence IDs: ['financials'] | Section 'Important Red Flags' cites unknown evidence IDs: ['financials'] | Section 'Pros' cites unknown evidence IDs: ['financials'] | Section 'Cons' cites unknown evidence IDs: ['financials'] | Section 'Data Gaps' cites unknown evidence IDs: ['financials'] | Section 'Final Summary' cites unknown evidence IDs: ['financials']"
-    },
     "monomark-engineering-india-limited_2026-12-02": {
       "status": "FAILED",
       "updated_at": "2026-12-01T02:54:47.082542+00:00",
@@ -111,6 +105,18 @@
       "updated_at": "2026-12-14T03:55:33.692385+00:00",
       "stage": "LLM_ANALYSIS",
       "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
+    },
+    "sillverton-industries-limited_2026-12-16": {
+      "status": "FAILED",
+      "updated_at": "2026-12-15T10:14:48.890365+00:00",
+      "stage": "EVIDENCE_COLLECTION",
+      "error": "Unable to download a usable RHP/DRHP from official/provider candidates. https://nsearchives.nseindia.com/content/ipo/RHP_SILLVERTON.zip: 404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/ipo/RHP_SILLVERTON.zip | https://nsearchives.nseindia.com/content/ipo/RHP_SILLVERTON.pdf: 404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/ipo/RHP_SILLVERTON.pdf | https://nsearchives.nseindia.com/content/ipo/DRHP_SILLVERTON.zip: 404 Client Error: Not Found for url: https://nsearchives.nseindia.com/content/ipo/DRHP_SILLVERTON.zip"
+    },
+    "svatantra-microfin-limited_2026-12-16": {
+      "status": "FAILED",
+      "updated_at": "2026-12-15T10:14:48.890365+00:00",
+      "stage": "LLM_ANALYSIS",
+      "error": "OpenRouter response failed strict validation: 18 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...sk\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
     }
   }
 }
