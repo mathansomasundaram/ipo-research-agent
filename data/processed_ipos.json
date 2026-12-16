@@ -1,17 +1,5 @@
 {
   "processed": {
-    "monomark-engineering-india-limited_2026-12-02": {
-      "status": "FAILED",
-      "updated_at": "2026-12-01T02:54:47.082542+00:00",
-      "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter response failed strict validation: 15 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...gh\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
-    },
-    "swara-baby-products-limited_2026-12-02": {
-      "status": "FAILED",
-      "updated_at": "2026-12-01T02:54:47.082542+00:00",
-      "stage": "ANALYSIS_VALIDATION",
-      "error": "Analysis validation failed: Section 'Business and earnings engine' cites unknown evidence IDs: ['EVENT-019'] | Section 'IPO deal terms and use of proceeds' cites unknown evidence IDs: ['EVENT-008', 'EVENT-028'] | Section 'Current market sentiment' cites unknown evidence IDs: ['EVENT-001', 'EVENT-028'] | Red flag 'Financial calculations and source data conflict.' cites unknown evidence IDs: ['EVENT-008'] | Red flag 'IPO size and fresh-issue amount are inconsistent across supplied evidence.' cites unknown evidence IDs: ['EVENT-008', 'EVENT-028']"
-    },
     "encube-ethicals-limited_2026-12-03": {
       "status": "FAILED",
       "updated_at": "2026-12-02T11:05:26.645052+00:00",
@@ -117,6 +105,30 @@
       "updated_at": "2026-12-15T10:14:48.890365+00:00",
       "stage": "LLM_ANALYSIS",
       "error": "OpenRouter response failed strict validation: 18 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...sk\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
+    },
+    "appl-containers-limited_2026-12-17": {
+      "status": "FAILED",
+      "updated_at": "2026-12-16T06:03:36.337675+00:00",
+      "stage": "LLM_ANALYSIS",
+      "error": "OpenRouter response failed strict validation: 5 validation errors for IPOAnalysis scorecard   Field required [type=missing, input_value={'company_name': 'APPL Co...ith operational needs']}, input_type=dict]     For further information visit https://errors.pydantic.dev/2.14/v/missing biggest_reason_to_consider   Field required [type=missing, input_value={'company_name': 'APPL Co...ith operational needs']}, input_type=dict]     For further information visit https://errors.pydantic.dev/2.14/v/missing biggest_reason_to_be_careful   Field required [type=missing, input_value={'company_name': 'APPL Co...ith operational needs']}, input_type=dict]     For further information visit https://errors.pyda"
+    },
+    "carlsberg-india-limited_2026-12-17": {
+      "status": "FAILED",
+      "updated_at": "2026-12-16T06:03:36.337675+00:00",
+      "stage": "ANALYSIS_VALIDATION",
+      "error": "Analysis validation failed: Section 'IPO Details' cites unknown evidence IDs: ['exchange_verification'] | Section 'Financial Health' cites unknown evidence IDs: ['calculated_metrics', 'financials'] | Section 'Is the Profit Real Cash' cites unknown evidence IDs: ['calculated_metrics', 'financials'] | Section 'Business Quality' cites unknown evidence IDs: ['financials'] | Section 'Recent Problems or Important Developments' cites unknown evidence IDs: ['EVENT-002', 'EVENT-010', 'EVENT-014', 'EVENT-021'] | Section 'Valuation' cites unknown evidence IDs: ['calculated_metrics', 'exchange_verification', 'financials'] | Section 'Important Red Flags' cites unknown evidence IDs: ['calculated_metrics',"
+    },
+    "hotel-polo-towers-limited_2026-12-17": {
+      "status": "FAILED",
+      "updated_at": "2026-12-16T06:03:36.337675+00:00",
+      "stage": "LLM_ANALYSIS",
+      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
+    },
+    "ujin-pharma-limited_2026-12-17": {
+      "status": "FAILED",
+      "updated_at": "2026-12-16T06:03:36.337675+00:00",
+      "stage": "LLM_ANALYSIS",
+      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
     }
   }
 }
