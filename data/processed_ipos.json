@@ -1,11 +1,5 @@
 {
   "processed": {
-    "encube-ethicals-limited_2026-12-03": {
-      "status": "FAILED",
-      "updated_at": "2026-12-02T11:05:26.645052+00:00",
-      "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
-    },
     "gujarat-victory-forgings-limited_2026-12-07": {
       "status": "FAILED",
       "updated_at": "2026-12-05T20:48:04.306400+00:00",
@@ -132,15 +126,15 @@
     },
     "anjali-labtech-limited_2026-12-18": {
       "status": "FAILED",
-      "updated_at": "2026-12-16T21:18:39.865844+00:00",
-      "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter response failed strict validation: 23 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...sk\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
+      "updated_at": "2026-12-17T18:00:07.853195+00:00",
+      "stage": "ANALYSIS_VALIDATION",
+      "error": "Analysis validation failed: Section 'Company Snapshot' cites unknown evidence IDs: ['exchange_verification'] | Section 'Where the Money Actually Comes From' cites unknown evidence IDs: ['financials'] | Section 'IPO Details' cites unknown evidence IDs: ['exchange_verification'] | Section 'Financial Health' cites unknown evidence IDs: ['calculated_metrics', 'financials'] | Section 'Is the Profit Real Cash' cites unknown evidence IDs: ['calculated_metrics', 'financials'] | Section 'Business Quality' cites unknown evidence IDs: ['financials'] | Section 'Valuation' cites unknown evidence IDs: ['calculated_metrics', 'exchange_verification', 'financials'] | Section 'Important Red Flags' cites unkno"
     },
     "ndr-invit-trust_2026-12-18": {
       "status": "FAILED",
-      "updated_at": "2026-12-16T21:18:39.865844+00:00",
+      "updated_at": "2026-12-17T18:00:07.853195+00:00",
       "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter response failed strict validation: 22 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...sk\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
+      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
     }
   }
 }
