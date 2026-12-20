@@ -138,7 +138,7 @@
     },
     "eco-fuel-systems-india-limited_2026-12-21": {
       "status": "FAILED",
-      "updated_at": "2026-12-19T17:14:19.484843+00:00",
+      "updated_at": "2026-12-20T17:27:31.313402+00:00",
       "stage": "LLM_ANALYSIS",
       "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
     }
