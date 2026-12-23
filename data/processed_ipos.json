@@ -1,27 +1,5 @@
 {
   "processed": {
-    "incred-holdings-limited_2026-12-09": {
-      "status": "FAILED",
-      "updated_at": "2026-12-08T02:26:58.891301+00:00",
-      "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter response failed strict validation: 24 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...gh\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
-    },
-    "veritas-finance-limited_2026-12-09": {
-      "status": "EMAIL_SENT",
-      "updated_at": "2026-12-08T02:26:58.891301+00:00",
-      "verdict": "DEEP ANALYSE",
-      "confidence": "MEDIUM",
-      "evidence_hash": "a521f34d971aa9605cf384f320cf7e275e80859e804298e05fcdde65168aa78f",
-      "report_file": "2026-12-09_veritas-finance-limited.pdf"
-    },
-    "aditya-creative-ornaments-limited_2026-12-09": {
-      "status": "EMAIL_SENT",
-      "updated_at": "2026-12-08T02:26:58.891301+00:00",
-      "verdict": "DEEP ANALYSE",
-      "confidence": "MEDIUM",
-      "evidence_hash": "4c30e5d672145ccef9207cc8f2f32518cdcf4b86227096c05c846a16c8b2153f",
-      "report_file": "2026-12-09_aditya-creative-ornaments-limited.pdf"
-    },
     "social-worth-technologies-limited_2026-12-10": {
       "status": "FAILED",
       "updated_at": "2026-12-08T23:42:19.124270+00:00",
@@ -111,6 +89,32 @@
       "updated_at": "2026-12-20T17:27:31.313402+00:00",
       "stage": "LLM_ANALYSIS",
       "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
+    },
+    "oswal-cables-limited_2026-12-28": {
+      "status": "FAILED",
+      "updated_at": "2026-12-23T19:13:48.972532+00:00",
+      "stage": "ANALYSIS_VALIDATION",
+      "error": "Analysis validation failed: Section 'Company Snapshot' cites unknown evidence IDs: ['exchange_verification'] | Section 'IPO Details' cites unknown evidence IDs: ['exchange_verification'] | Section 'Recent Developments' cites unknown evidence IDs: ['EVENT-001', 'EVENT-002', 'EVENT-009', 'EVENT-017', 'exchange_verification'] | Section 'Red Flags / Forensic Check' cites unknown evidence IDs: ['EVENT-017'] | Section 'Market Sentiment' cites unknown evidence IDs: ['EVENT-002', 'exchange_verification'] | Section 'Cons' cites unknown evidence IDs: ['EVENT-017'] | Section 'Final Summary' cites unknown evidence IDs: ['exchange_verification']"
+    },
+    "shriram-food-industry-limited_2026-12-28": {
+      "status": "FAILED",
+      "updated_at": "2026-12-23T19:13:48.972532+00:00",
+      "stage": "LLM_ANALYSIS",
+      "error": "OpenRouter response failed strict validation: 24 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...sk\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
+    },
+    "conceptia-technologies-limited_2026-12-28": {
+      "status": "FAILED",
+      "updated_at": "2026-12-23T19:13:48.972532+00:00",
+      "stage": "ANALYSIS_VALIDATION",
+      "error": "Analysis validation failed: Section 'Company Snapshot' cites unknown evidence IDs: ['EVENT-005'] | Section 'IPO Terms And Structure' cites unknown evidence IDs: ['EVENT-005'] | Section 'Use Of IPO Proceeds' cites unknown evidence IDs: ['EVENT-013'] | Section 'Cash Flow And Balance Sheet' cites unknown evidence IDs: ['EVENT-013'] | Section 'Red Flags' cites unknown evidence IDs: ['EVENT-005'] | Section 'Pros And Cons' cites unknown evidence IDs: ['EVENT-005']"
+    },
+    "transline-technologies-limited_2026-12-28": {
+      "status": "EMAIL_SENT",
+      "updated_at": "2026-12-23T19:13:48.972532+00:00",
+      "verdict": "DEEP ANALYSE",
+      "confidence": "MEDIUM",
+      "evidence_hash": "3937e47c2e8bdaa6877e40a9f3fd0c3c556bd1e40b6b78cc916554d23c8beea0",
+      "report_file": "2026-12-28_transline-technologies-limited.pdf"
     }
   }
 }
