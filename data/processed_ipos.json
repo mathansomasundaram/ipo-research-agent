@@ -1,17 +1,5 @@
 {
   "processed": {
-    "atomberg-technologies-limited_2026-12-11": {
-      "status": "FAILED",
-      "updated_at": "2026-12-10T03:28:01.454548+00:00",
-      "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter response failed strict validation: 21 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...gh\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
-    },
-    "oravel-stays-limited_2026-12-11": {
-      "status": "FAILED",
-      "updated_at": "2026-12-10T03:28:01.454548+00:00",
-      "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
-    },
     "alps-digital-devices-limited_2026-12-15": {
       "status": "FAILED",
       "updated_at": "2026-12-14T03:55:33.692385+00:00",
@@ -79,10 +67,12 @@
       "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
     },
     "oswal-cables-limited_2026-12-28": {
-      "status": "FAILED",
-      "updated_at": "2026-12-24T19:06:10.444502+00:00",
-      "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
+      "status": "EMAIL_SENT",
+      "updated_at": "2026-12-25T18:55:22.691335+00:00",
+      "verdict": "DEEP ANALYSE",
+      "confidence": "MEDIUM",
+      "evidence_hash": "39b0d253333cdabdc2c1f8ade5f71a8322db0914fe9a56d25b3668ba0a899fae",
+      "report_file": "2026-12-28_oswal-cables-limited.pdf"
     },
     "shriram-food-industry-limited_2026-12-28": {
       "status": "EMAIL_SENT",
@@ -94,9 +84,9 @@
     },
     "conceptia-technologies-limited_2026-12-28": {
       "status": "FAILED",
-      "updated_at": "2026-12-24T19:06:10.444502+00:00",
-      "stage": "ANALYSIS_VALIDATION",
-      "error": "Analysis validation failed: Section 'Where the Money Actually Comes From' cites unknown evidence IDs: ['financials'] | Section 'Financial Health' cites unknown evidence IDs: ['financials'] | Section 'Is the Profit Real Cash' cites unknown evidence IDs: ['financials'] | Section 'Valuation' cites unknown evidence IDs: ['financials'] | Section 'Important Red Flags' cites unknown evidence IDs: ['financials'] | Section 'Top Risks' cites unknown evidence IDs: ['financials'] | Section 'Cons' cites unknown evidence IDs: ['financials'] | Section 'Final Summary' cites unknown evidence IDs: ['financials']"
+      "updated_at": "2026-12-25T18:55:22.691335+00:00",
+      "stage": "LLM_ANALYSIS",
+      "error": "OpenRouter response failed strict validation: 22 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...sk\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
     },
     "transline-technologies-limited_2026-12-28": {
       "status": "EMAIL_SENT",
