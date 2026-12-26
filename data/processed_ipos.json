@@ -84,9 +84,9 @@
     },
     "conceptia-technologies-limited_2026-12-28": {
       "status": "FAILED",
-      "updated_at": "2026-12-25T18:55:22.691335+00:00",
+      "updated_at": "2026-12-26T17:48:16.421427+00:00",
       "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter response failed strict validation: 22 validation errors for IPOAnalysis scorecard   Input should be a valid dictionary or instance of Scorecard [type=model_type, input_value='{\"completionState\":\"comp...sk\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.0   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='{\"completionState\":\"comp...ay\"}]],\"type\":\"Object\"}', input_type=str]     For further information visit https://errors.pydantic.dev/2.14/v/model_type sections.1   Input should be a valid dictionary or instance of ReportSection [type=model_type, input_value='"
+      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
     },
     "transline-technologies-limited_2026-12-28": {
       "status": "EMAIL_SENT",
