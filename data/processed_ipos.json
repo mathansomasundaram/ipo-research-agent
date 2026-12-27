@@ -84,9 +84,9 @@
     },
     "conceptia-technologies-limited_2026-12-28": {
       "status": "FAILED",
-      "updated_at": "2026-12-26T17:48:16.421427+00:00",
-      "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
+      "updated_at": "2026-12-27T18:11:23.500778+00:00",
+      "stage": "ANALYSIS_VALIDATION",
+      "error": "Analysis validation failed: Section 'Financial Performance' cites unknown evidence IDs: ['financials'] | Section 'Profit Quality and Cash Flow' cites unknown evidence IDs: ['calculated_metrics', 'financials'] | Section 'Debt and Balance Sheet' cites unknown evidence IDs: ['financials'] | Section 'Valuation' cites unknown evidence IDs: ['financials'] | Section 'Red Flags and Forensic Concerns' cites unknown evidence IDs: ['financials'] | Section 'Market Sentiment' cites unknown evidence IDs: ['ipo'] | Section 'Cons' cites unknown evidence IDs: ['financials'] | Section 'Data Gaps' cites unknown evidence IDs: ['financials', 'ipo'] | Section 'Final Summary' cites unknown evidence IDs: ['financia"
     },
     "transline-technologies-limited_2026-12-28": {
       "status": "EMAIL_SENT",
