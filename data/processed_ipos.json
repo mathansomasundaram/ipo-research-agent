@@ -1,17 +1,5 @@
 {
   "processed": {
-    "alps-digital-devices-limited_2026-12-15": {
-      "status": "FAILED",
-      "updated_at": "2026-12-14T03:55:33.692385+00:00",
-      "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
-    },
-    "dasra-healthcare-limited_2026-12-15": {
-      "status": "FAILED",
-      "updated_at": "2026-12-14T03:55:33.692385+00:00",
-      "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
-    },
     "sillverton-industries-limited_2026-12-16": {
       "status": "FAILED",
       "updated_at": "2026-12-15T10:14:48.890365+00:00",
