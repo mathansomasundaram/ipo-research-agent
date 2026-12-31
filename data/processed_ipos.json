@@ -1,29 +1,5 @@
 {
   "processed": {
-    "appl-containers-limited_2026-12-17": {
-      "status": "FAILED",
-      "updated_at": "2026-12-16T06:03:36.337675+00:00",
-      "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter response failed strict validation: 5 validation errors for IPOAnalysis scorecard   Field required [type=missing, input_value={'company_name': 'APPL Co...ith operational needs']}, input_type=dict]     For further information visit https://errors.pydantic.dev/2.14/v/missing biggest_reason_to_consider   Field required [type=missing, input_value={'company_name': 'APPL Co...ith operational needs']}, input_type=dict]     For further information visit https://errors.pydantic.dev/2.14/v/missing biggest_reason_to_be_careful   Field required [type=missing, input_value={'company_name': 'APPL Co...ith operational needs']}, input_type=dict]     For further information visit https://errors.pyda"
-    },
-    "carlsberg-india-limited_2026-12-17": {
-      "status": "FAILED",
-      "updated_at": "2026-12-16T06:03:36.337675+00:00",
-      "stage": "ANALYSIS_VALIDATION",
-      "error": "Analysis validation failed: Section 'IPO Details' cites unknown evidence IDs: ['exchange_verification'] | Section 'Financial Health' cites unknown evidence IDs: ['calculated_metrics', 'financials'] | Section 'Is the Profit Real Cash' cites unknown evidence IDs: ['calculated_metrics', 'financials'] | Section 'Business Quality' cites unknown evidence IDs: ['financials'] | Section 'Recent Problems or Important Developments' cites unknown evidence IDs: ['EVENT-002', 'EVENT-010', 'EVENT-014', 'EVENT-021'] | Section 'Valuation' cites unknown evidence IDs: ['calculated_metrics', 'exchange_verification', 'financials'] | Section 'Important Red Flags' cites unknown evidence IDs: ['calculated_metrics',"
-    },
-    "hotel-polo-towers-limited_2026-12-17": {
-      "status": "FAILED",
-      "updated_at": "2026-12-16T06:03:36.337675+00:00",
-      "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
-    },
-    "ujin-pharma-limited_2026-12-17": {
-      "status": "FAILED",
-      "updated_at": "2026-12-16T06:03:36.337675+00:00",
-      "stage": "LLM_ANALYSIS",
-      "error": "OpenRouter returned an empty analysis response (model=liquid/lfm-3-1.7b:free; finish_reason=length)"
-    },
     "anjali-labtech-limited_2026-12-18": {
       "status": "FAILED",
       "updated_at": "2026-12-17T18:00:07.853195+00:00",
